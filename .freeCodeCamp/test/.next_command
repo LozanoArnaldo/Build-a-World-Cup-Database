@@ -229,3 +229,5 @@ sudo service postgresql start
 psql --username=freecodecamp --dbname=postgres
 ./queries.sh > resultado.txt
 ./queries.sh > resultado.txt
+git init
+git add .
